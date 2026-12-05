@@ -36,6 +36,7 @@ class SearchScreen extends StatelessWidget {
                       value.searchprovider(name: v);
                     }
                   },
+                  //commit 1
                   decoration: InputDecoration(
                     prefixIcon: Icon(Icons.search),
                     label: Text("title"),
